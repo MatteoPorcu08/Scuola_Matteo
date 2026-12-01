@@ -3,7 +3,7 @@
 <head>
     <title>Ricerca Studenti</title>
 </head>
-<body>
+<body>c 
     <h2>Ricerca di uno studente</h2>
 
     <form method="GET" action="">

@@ -1,0 +1,80 @@
+package fermi.asporni.socket.verifica_tpsit;
+
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.IOException;
+import java.net.Socket;
+import java.net.UnknownHostException;
+import java.util.Scanner;
+
+public class Client {
+
+	public static void main(String[] args) throws UnknownHostException, IOException {
+		Socket socket = new Socket("localhost", 51231);
+		
+		DataOutputStream scrivi = new DataOutputStream (socket.getOutputStream());
+		DataInputStream leggi = new DataInputStream (socket.getInputStream());
+		
+		Scanner scanner =new Scanner(System.in);
+		
+		String richiesta = leggi.readUTF();
+		
+		System.out.print(richiesta);
+		
+		int scelta;
+		
+		System.out.println("\nScegli tra: 1,2,3,4");
+		scelta = scanner.nextInt();
+		scanner. nextLine();
+		
+		scrivi.writeInt(scelta);
+		
+		switch(scelta) {
+		
+		case 1:
+			String cerchio = leggi.readUTF();
+			System.out.print(cerchio);
+			double raggio = scanner.nextDouble();
+			scanner.nextLine();
+			scrivi.writeDouble(raggio);
+			
+			double areaCerchio = leggi.readDouble();
+			System.out.println("L'area del cerchio è " +areaCerchio);
+			break;
+			
+		case 2:
+			String rettangolo = leggi.readUTF();
+			System.out.print(rettangolo);
+			double base = scanner.nextDouble();
+			double altezza = scanner.nextDouble();
+			scanner.nextLine();
+			scrivi.writeDouble(base);
+			scrivi.writeDouble(altezza);
+			
+			double areaRettangolo = leggi.readDouble();
+			System.out.println("L'area del rettangolo è " +areaRettangolo);
+			break;
+			
+		case 3:
+			String quadrato = leggi.readUTF();
+			System.out.print(quadrato);
+			double lato = scanner.nextDouble();
+			scanner.nextLine();
+			scrivi.writeDouble(lato);
+			
+			double areaQuadrato = leggi.readDouble();
+			System.out.println("L'area del quadrato è " +areaQuadrato);
+			break;
+			
+		case 4:
+			String exit = leggi.readUTF();		
+			System.out.print(exit);
+			break;
+		}
+
+		leggi.close();
+		scrivi.close();
+		scanner.close();
+		socket.close();
+	}
+}

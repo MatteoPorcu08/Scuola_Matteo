@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <title>Calcola Bootstrap</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<div class="container-fluid">
+    <h1>Calcola Bootstrap</h1>
+    <p>Inserisci raggio e altezza di un cilindro per calcolarne l'area.</p>
+</div>
+
+<div class="container-fluid">
+    <form class="form-inline" action="../Area/calcola.php" method="post">
+    <label for="raggio" class="mr-sm-2">Raggio:</label>
+    <input type="number" class="form-control mb-2 mr-sm-2" placeholder="Inserisci il raggio"
+            id="raggio" name="raggio" min="0" step="any" required>
+
+    <label for="altezza" class="mr-sm-2">Altezza:</label>
+    <input type="number" class="form-control mb-2 mr-sm-2" placeholder="Inserisci l'altezza"
+            id="altezza" name="altezza" min="0" step="any" required>
+
+    <button type="submit" class="btn btn-primary mb-2">Calcola area</button>
+    </form>
+</div>
+
+</body>
+</html>

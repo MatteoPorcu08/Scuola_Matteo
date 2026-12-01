@@ -1,21 +1,52 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <libraryInfos>
-<libraryInfo home="C:\Program Files\Java\jre1.8.0_503" version="1.8.0_503">
-<bootpath>
-<entry path="C:\Program Files\Java\jre1.8.0_503\lib\resources.jar"/>
-<entry path="C:\Program Files\Java\jre1.8.0_503\lib\rt.jar"/>
-<entry path="C:\Program Files\Java\jre1.8.0_503\lib\jsse.jar"/>
-<entry path="C:\Program Files\Java\jre1.8.0_503\lib\jce.jar"/>
-<entry path="C:\Program Files\Java\jre1.8.0_503\lib\charsets.jar"/>
-<entry path="C:\Program Files\Java\jre1.8.0_503\lib\jfr.jar"/>
-<entry path="C:\Program Files\Java\jre1.8.0_503\classes"/>
-</bootpath>
-<extensionDirs>
-<entry path="C:\Program Files\Java\jre1.8.0_503\lib\ext"/>
-<entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
-</extensionDirs>
-<endorsedDirs>
-<entry path="C:\Program Files\Java\jre1.8.0_503\lib\endorsed"/>
-</endorsedDirs>
-</libraryInfo>
+    <libraryInfo home="C:\Users\5B INF\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.5.v20261030-0959\jre" version="25.0.5"/>
+    <libraryInfo home="C:\Program Files\Java\jre1.8.0_503" version="1.8.0_503">
+        <bootpath>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\lib\resources.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\lib\rt.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\lib\jsse.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\lib\jce.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\lib\charsets.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\lib\jfr.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\lib\ext"/>
+            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="C:\Program Files\Java\jre1.8.0_503\lib\endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="C:\Users\5B INF\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.5.v20261030-0959" version="25.0.5">
+        <bootpath>
+            <entry path="null"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="null"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="null"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="C:\Program Files\Java\jdk-27" version="27"/>
+    <libraryInfo home="C:\Program Files (x86)\Java\jre1.8.0_503" version="1.8.0_503">
+        <bootpath>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\lib\resources.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\lib\rt.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\lib\jsse.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\lib\jce.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\lib\charsets.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\lib\jfr.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\lib\ext"/>
+            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_503\lib\endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
 </libraryInfos>

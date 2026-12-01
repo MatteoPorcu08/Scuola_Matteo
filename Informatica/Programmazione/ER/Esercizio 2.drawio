@@ -1,0 +1,79 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="er_02_comune_regione" name="02 - Comuni e Regioni">
+    <mxGraphModel dx="1414" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="760" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="leftband" parent="1" style="rounded=1;arcSize=12;strokeColor=#E2E8F0;fillColor=#F8FAFC;" value="" vertex="1">
+          <mxGeometry height="690" width="433" x="62" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rightband" parent="1" style="rounded=1;arcSize=12;strokeColor=#E2E8F0;fillColor=#F8FAFC;" value="" vertex="1">
+          <mxGeometry height="680" width="433" x="785" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_l0" edge="1" parent="1" source="attr_l0" style="edgeStyle=none;html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.7;startArrow=none;endArrow=none;" target="ent_l">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_l1" edge="1" parent="1" source="attr_l1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.7;startArrow=none;endArrow=none;" target="ent_l">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_l2" edge="1" parent="1" source="attr_l2" style="edgeStyle=none;html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.7;startArrow=none;endArrow=none;" target="ent_l">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_r0" edge="1" parent="1" source="attr_r0" style="edgeStyle=none;html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.7;startArrow=none;endArrow=none;" target="ent_r">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_r1" edge="1" parent="1" source="attr_r1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.7;startArrow=none;endArrow=none;" target="ent_r">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_r2" edge="1" parent="1" source="attr_r2" style="edgeStyle=none;html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.7;startArrow=none;endArrow=none;" target="ent_r">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_main_left" edge="1" parent="1" source="ent_l" style="edgeStyle=none;html=1;rounded=0;strokeColor=#334155;strokeWidth=2.6;startArrow=none;endArrow=none;" target="association">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_main_right" edge="1" parent="1" source="association" style="edgeStyle=none;html=1;rounded=0;strokeColor=#334155;strokeWidth=2.6;startArrow=none;endArrow=none;" target="ent_r">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#005700;strokeWidth=2.5;fillColor=#008a00;fontColor=#ffffff;fontFamily=Helvetica;fontSize=22;fontStyle=1;shadow=0;" value="COMUNE" vertex="1">
+          <mxGeometry height="90" width="220" x="170" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#005700;strokeWidth=2.5;fillColor=#008a00;fontColor=#ffffff;fontFamily=Helvetica;fontSize=22;fontStyle=1;shadow=0;" value="REGIONE" vertex="1">
+          <mxGeometry height="90" width="220" x="890" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="association" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#001DBC;strokeWidth=2.5;fillColor=#0050ef;fontColor=#ffffff;fontFamily=Helvetica;fontSize=18;fontStyle=1;" value="APPARTIENE&amp;nbsp;" vertex="1">
+          <mxGeometry height="110" width="176" x="552" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_l0" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#D97706;strokeWidth=2;fillColor=#FEF3C7;fontFamily=Helvetica;fontColor=#92400E;fontSize=17;fontStyle=1;" value="&lt;u&gt;codice_istat&lt;/u&gt;" vertex="1">
+          <mxGeometry height="62" width="180" x="80" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_l1" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#64748B;strokeWidth=1.8;fillColor=#FFFFFF;fontFamily=Helvetica;fontColor=#1E293B;fontSize=17;" value="nome" vertex="1">
+          <mxGeometry height="62" width="180" x="210" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_l2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#64748B;strokeWidth=1.8;fillColor=#FFFFFF;fontFamily=Helvetica;fontColor=#1E293B;fontSize=17;" value="popolazione" vertex="1">
+          <mxGeometry height="62" width="200" x="295" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_r0" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#D97706;strokeWidth=2;fillColor=#FEF3C7;fontFamily=Helvetica;fontColor=#92400E;fontSize=17;fontStyle=1;" value="&lt;u&gt;id_regione&lt;/u&gt;" vertex="1">
+          <mxGeometry height="62" width="180" x="800" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_r1" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#64748B;strokeWidth=1.8;fillColor=#FFFFFF;fontFamily=Helvetica;fontColor=#1E293B;fontSize=17;" value="nome" vertex="1">
+          <mxGeometry height="62" width="180" x="940" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_r2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#64748B;strokeWidth=1.8;fillColor=#FFFFFF;fontFamily=Helvetica;fontColor=#1E293B;fontSize=17;" value="capoluogo" vertex="1">
+          <mxGeometry height="62" width="200" x="1030" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="mult_l" parent="1" style="rounded=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=#CBD5E1;strokeWidth=1;fillColor=#FFFFFF;fontColor=#0F172A;fontFamily=Helvetica;fontSize=18;fontStyle=1;" value="(1, 1)&amp;nbsp; &amp;nbsp;T" vertex="1">
+          <mxGeometry height="39" width="92" x="403" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="mult_r" parent="1" style="rounded=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=#CBD5E1;strokeWidth=1;fillColor=#FFFFFF;fontColor=#0F172A;fontFamily=Helvetica;fontSize=18;fontStyle=1;" value="(0, N)&amp;nbsp; &amp;nbsp;P" vertex="1">
+          <mxGeometry height="39" width="92" x="790" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="liLzi_ThZrbfsMGPgEc6-1" parent="1" style="rounded=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=#CBD5E1;strokeWidth=1;fillColor=#FFFFFF;fontColor=#0F172A;fontFamily=Helvetica;fontSize=18;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="39" width="92" x="403" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="liLzi_ThZrbfsMGPgEc6-2" parent="1" style="rounded=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=#CBD5E1;strokeWidth=1;fillColor=#FFFFFF;fontColor=#0F172A;fontFamily=Helvetica;fontSize=18;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="39" width="92" x="790" y="190" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
