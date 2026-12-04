@@ -1,9 +1,17 @@
 <?php
 session_start();
 
-// Se viene inserito un nome
-if (isset($_POST["nome"])) {
-    $_SESSION["nome"] = $_POST["nome"];
+// Creiamo l'array nella sessione
+if (!isset($_SESSION["studenti"])) {
+    $_SESSION["studenti"] = array();
+}
+
+// Inseriamo un nuovo nome
+if (isset($_POST["nome"]) && $_POST["nome"] != "") {
+
+    $nome = $_POST["nome"];
+
+    $_SESSION["studenti"][] = $nome;
 }
 ?>
 <!DOCTYPE html>
@@ -22,9 +30,9 @@ if (isset($_POST["nome"])) {
 </form>
 
 <?php
-// Se il nome è salvato nella sessione
-if (isset($_SESSION["nome"])) {
-    echo "Ciao " . htmlspecialchars($_SESSION["nome"]);
+// Mostriamo i nomi salvati nella sessione
+foreach ($_SESSION["studenti"] as $studente) {
+    echo "Ciao " . htmlspecialchars($studente) . "<br>";
 }
 ?>
 
