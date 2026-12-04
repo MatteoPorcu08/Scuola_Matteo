@@ -4,10 +4,10 @@
   "data_fingerprint": "a3166d2a040c3c87c01215ca3a65c9724e86f17356eb202e0315f6a7b497248d",
   "data_head": "42072d5289c57a6351ed806c5a54323457600a43",
   "device_id": "1281815d3a294c379ed1dd2e6709487a",
-  "last_seen_utc": "2026-12-04T08:42:52+00:00",
+  "last_seen_utc": "2026-12-04T08:44:40+00:00",
   "local_pending": 0,
   "name": "Cyberlab",
   "remote_pending": 0,
   "schema": 2,
-  "state": "unknown"
+  "state": "updated"
 }
