@@ -1,10 +1,10 @@
 {
   "app_version": "0.3.0",
   "data_branch": "main",
-  "data_fingerprint": "1fe42125a2510b522140d2e29a34752b9e4120252ac0f819ecb8563984c6be29",
+  "data_fingerprint": "fe65a6ac756eb275e2760d628566a4cf0d6d9523ceb0594fcabffea6156a6ccd",
   "data_head": "3dd5886b926cf8e6136898ff7b85df7923b04a73",
   "device_id": "1281815d3a294c379ed1dd2e6709487a",
-  "last_seen_utc": "2026-12-04T08:09:46+00:00",
+  "last_seen_utc": "2026-12-04T08:14:33+00:00",
   "local_pending": 0,
   "name": "Cyberlab",
   "remote_pending": 0,
