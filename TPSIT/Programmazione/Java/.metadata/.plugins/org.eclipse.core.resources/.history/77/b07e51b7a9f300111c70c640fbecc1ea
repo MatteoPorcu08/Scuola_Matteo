@@ -1,0 +1,12 @@
+package it.asproni.fermi.edu.it_ES1;
+
+import com.google.gson.*;
+
+public class LabJSON {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;GsonTest&apos;&#x0D;&#x0A;- Original project: &apos;GsonTest&apos;&#x0D;&#x0A;- Original element: &apos;GsonTest/src/it.asporni.fermi.edu.it_Gson&apos;" description="Delete element" element1="/src&lt;it.asporni.fermi.edu.it_Gson" element2="/src&lt;it.asporni.fermi.edu" element3="/src&lt;it.asporni.fermi" element4="/src&lt;it.asporni" element5="/src&lt;it" elements="5" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1796804042902" subPackages="false" version="1.0"/>
+</session>

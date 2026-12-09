@@ -1,0 +1,10 @@
+package it.asproni.fermi.edu.it_ES1;
+
+public class LabJSON {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

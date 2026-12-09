@@ -1,0 +1,17 @@
+package it.asproni.fermi.edu.it_ES1;
+
+import com.google.gson.*;
+
+public class LabJSON {
+
+	public static void main(String[] args) {
+		
+		String datiJson = "{\"nome\":\"mario\",\"eta\":20,\"occupato\":true}";
+        
+        Persona persona2 = gson.fromJson(datiJson,Persona.class);
+        System.out.println(persona2.getNome());
+		
+
+	}
+
+}
