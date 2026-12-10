@@ -2,7 +2,14 @@
 <qualifiedTypeNameHistroy>
     <fullyQualifiedTypeName name="java.io.OutputStream"/>
     <fullyQualifiedTypeName name="com.google.gson.Gson"/>
-    <fullyQualifiedTypeName name="java.lang.String"/>
     <fullyQualifiedTypeName name="it.asproni.fermi.edu.it_Gson.Persona"/>
+    <fullyQualifiedTypeName name="java.awt.List"/>
+    <fullyQualifiedTypeName name="it.asproni.fermi.edu.it_ES1.Laboratorio"/>
+    <fullyQualifiedTypeName name="it.asproni.fermi.edu.it_ES2.Libro"/>
+    <fullyQualifiedTypeName name="java.lang.ArrayIndexOutOfBoundsException"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="it.asproni.fermi.edu.it_ES2.Persona"/>
+    <fullyQualifiedTypeName name="it.asproni.fermi.edu.it_ES2.Libreria"/>
+    <fullyQualifiedTypeName name="java.lang.String"/>
     <fullyQualifiedTypeName name="java.lang.System"/>
 </qualifiedTypeNameHistroy>

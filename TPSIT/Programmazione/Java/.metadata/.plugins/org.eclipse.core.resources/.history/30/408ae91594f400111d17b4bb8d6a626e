@@ -1,0 +1,16 @@
+package it.asproni.fermi.edu.it_ES2;
+
+import com.google.gson.*;
+
+public class TestJSON {
+
+	public static void main(String[] args) {
+		
+		Gson gson = new Gson();
+		
+		Persona persona= new Persona("Mario", "Rossi");
+		Libro 1 = new Libro ("La bella e la Bestia", 500);
+		Libro 12 = new Libro ("Daniele non parte", 1000);
+		
+	}
+}

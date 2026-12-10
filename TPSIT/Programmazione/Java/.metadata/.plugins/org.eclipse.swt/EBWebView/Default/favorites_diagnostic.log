@@ -167,3 +167,93 @@
 2026-12-09 08:17:57.022: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-09 08:17:57.022: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-09 08:20:12.358: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 11:55:26.657: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 11:55:26.657: [INFO] Profiles total count: 1
+2026-12-10 11:55:26.657: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T07:50:43.655Z
+2026-12-10 11:55:26.657: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 11:55:26.657: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T07:50:43.655Z
+2026-12-10 11:55:26.657: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 11:55:26.657: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 11:55:26.657: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 11:55:26.657: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 11:55:36.407: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 11:58:35.072: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 11:58:35.072: [INFO] Profiles total count: 1
+2026-12-10 11:58:35.072: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 11:58:35.072: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 11:58:35.072: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 11:58:35.072: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 11:58:35.072: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 11:58:35.072: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 11:58:35.072: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 11:58:37.795: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 11:59:50.382: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 11:59:50.382: [INFO] Profiles total count: 1
+2026-12-10 11:59:50.382: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 11:59:50.382: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 11:59:50.382: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 11:59:50.382: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 11:59:50.382: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 11:59:50.382: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 11:59:50.382: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 11:59:53.372: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:00:12.937: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:00:12.937: [INFO] Profiles total count: 1
+2026-12-10 12:00:12.937: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:00:12.937: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:00:12.937: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:00:12.937: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 12:00:12.937: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 12:00:12.937: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 12:00:12.937: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:00:15.612: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:00:21.656: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:00:21.656: [INFO] Profiles total count: 1
+2026-12-10 12:00:21.656: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:00:21.656: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:00:21.656: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:00:21.656: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 12:00:21.656: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 12:00:21.656: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 12:00:21.656: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:00:24.327: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:01:21.824: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:01:21.824: [INFO] Profiles total count: 1
+2026-12-10 12:01:21.824: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:01:21.824: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:01:21.824: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:01:21.824: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 12:01:21.824: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 12:01:21.824: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 12:01:21.824: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:12:52.386: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:20:19.570: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:20:19.570: [INFO] Profiles total count: 1
+2026-12-10 12:20:19.570: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:20:19.570: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:20:19.570: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:20:19.570: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 12:20:19.570: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 12:20:19.570: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 12:20:19.570: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:20:23.025: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:23:44.745: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:23:44.745: [INFO] Profiles total count: 1
+2026-12-10 12:23:44.745: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:23:44.745: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 12:23:44.745: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 12:23:44.745: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 12:23:44.745: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 12:23:44.745: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 12:23:44.745: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 12:23:49.690: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 13:04:59.471: [INFO] CurrentProfilePath: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 13:04:59.471: [INFO] Profiles total count: 1
+2026-12-10 13:04:59.471: [INFO] Profile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 13:04:59.471: [INFO] LastUsedProfileDir: C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 13:04:59.471: [INFO] MostRecentlyActiveProfile: name=Profilo 1 path=C:\Users\5B INF\AppData\Local\SchoolHub\Workspaces\Scuola\TPSIT\Programmazione\Java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-10T11:55:35.388Z
+2026-12-10 13:04:59.471: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 13:04:59.471: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 13:04:59.471: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 13:04:59.471: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 13:05:14.367: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

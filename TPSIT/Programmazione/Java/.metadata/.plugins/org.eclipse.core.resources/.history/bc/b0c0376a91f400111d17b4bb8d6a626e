@@ -1,0 +1,14 @@
+package it.asproni.fermi.edu.it_ES1;
+
+import java.awt.List;
+import java.util.ArrayList;
+
+public class Laboratorio {
+	
+	String nome;
+	 private boolean agibile;
+	private int numPostazioni;
+	ArrayList<String> classiAttive;
+	ArrayList<Dispositivo> dispositivi;
+
+}

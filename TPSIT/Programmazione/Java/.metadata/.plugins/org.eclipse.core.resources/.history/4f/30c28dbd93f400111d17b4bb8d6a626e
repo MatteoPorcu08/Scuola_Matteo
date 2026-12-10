@@ -1,0 +1,13 @@
+package it.asproni.fermi.edu.it_ES2;
+
+import com.google.gson.*;
+
+public class TestJSON {
+
+	public static void main(String[] args) {
+		
+		Gson gson = new Gson();
+		
+		
+	}
+}
