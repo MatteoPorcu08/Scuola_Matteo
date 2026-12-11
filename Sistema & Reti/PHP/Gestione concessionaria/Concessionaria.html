@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Concessionaria Auto</title>
+</head>
+
+<body>
+
+    <h2>GESTIONE CONCESSIONARIA AUTO</h2>
+
+    <h3>Inserimento automobile</h3>
+
+    <form method="POST" action="Concessionaria.php">
+        Marca:
+        <input type="text" name="marca" required>
+        <br><br>
+
+        Modello:
+        <input type="text" name="modello" required>
+        <br><br>
+
+        Quantità:
+        <input type="number" name="quantita" min="1" required>
+        <br><br>
+
+        <input type="submit" name="inserisci" value="Inserisci">
+    </form>
+
+    <hr>
+
+    <h3>Operazioni sull'archivio</h3>
+
+    <form method="POST" action="Concessionaria.php">
+        <input type="submit" name="stampa" value="Stampa archivio">
+        <input type="submit" name="totali" value="Totali per marca">
+        <input type="submit" name="reset" value="Reset archivio">
+    </form>
+
+</body>
+</html>
