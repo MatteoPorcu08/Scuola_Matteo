@@ -1,0 +1,13 @@
+{
+  "app_version": "0.3.0",
+  "data_branch": "main",
+  "data_fingerprint": "",
+  "data_head": "9b6798cc2cb8a0caff6505a29a101ea9f17b1e17",
+  "device_id": "baf09210a3764df3b622e84923e1426c",
+  "last_seen_utc": "2026-12-13T11:01:34+00:00",
+  "local_pending": 0,
+  "name": "Laptop Matteo",
+  "remote_pending": 0,
+  "schema": 2,
+  "state": "unknown"
+}
